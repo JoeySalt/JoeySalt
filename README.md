@@ -84,7 +84,7 @@ Plus Drizzle ORM, Turborepo, shadcn/ui, Inertia.js, Better Auth, discord.py, Web
 
 ## Off the clock
 
-Usually gaming, watching anime or digging for new music.
+Usually gaming, watching moviesor digging for new music.
 
 ## Get in touch
 
