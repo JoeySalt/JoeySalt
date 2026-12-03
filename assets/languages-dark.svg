@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="Most used languages">
+  <title>Most used languages</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .title { font-size: 15px; font-weight: 600; }
+    .label { font-size: 13px; fill: #9198a1; }
+    .value { font-size: 13px; font-weight: 600; }
+    .big { font-size: 30px; font-weight: 700; fill: #39c5cf; }
+    .small { font-size: 11.5px; fill: #9198a1; }
+  </style>
+  <rect x="0.5" y="0.5" width="399" height="189" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="22" y="34" class="title">Most used languages</text>
+  <clipPath id="bar"><rect x="22" y="52" width="356" height="8" rx="4"/></clipPath>
+  <rect x="22" y="52" width="356" height="8" rx="4" fill="#21262d"/>
+  <g clip-path="url(#bar)">
+    <rect x="22.00" y="52" width="150.93" height="8" fill="#3178c6"/>
+    <rect x="172.43" y="52" width="84.95" height="8" fill="#4F5D95"/>
+    <rect x="256.88" y="52" width="68.61" height="8" fill="#3572A5"/>
+    <rect x="324.99" y="52" width="38.44" height="8" fill="#dea584"/>
+    <rect x="362.93" y="52" width="14.50" height="8" fill="#1a5e9a"/>
+    <rect x="376.93" y="52" width="1.57" height="8" fill="#f1e05a"/>
+  </g>
+  <circle cx="27" cy="88" r="5" fill="#3178c6"/>
+  <text x="39" y="92" class="value">TypeScript</text>
+  <text x="172" y="92" class="label" text-anchor="end">42.3%</text>
+  <circle cx="207" cy="88" r="5" fill="#4F5D95"/>
+  <text x="219" y="92" class="value">PHP</text>
+  <text x="352" y="92" class="label" text-anchor="end">23.7%</text>
+  <circle cx="27" cy="118" r="5" fill="#3572A5"/>
+  <text x="39" y="122" class="value">Python</text>
+  <text x="172" y="122" class="label" text-anchor="end">19.1%</text>
+  <circle cx="207" cy="118" r="5" fill="#dea584"/>
+  <text x="219" y="122" class="value">Rust</text>
+  <text x="352" y="122" class="label" text-anchor="end">10.7%</text>
+  <circle cx="27" cy="148" r="5" fill="#1a5e9a"/>
+  <text x="39" y="152" class="value">WGSL</text>
+  <text x="172" y="152" class="label" text-anchor="end">3.9%</text>
+  <circle cx="207" cy="148" r="5" fill="#f1e05a"/>
+  <text x="219" y="152" class="value">JavaScript</text>
+  <text x="352" y="152" class="label" text-anchor="end">0.3%</text>
+</svg>
