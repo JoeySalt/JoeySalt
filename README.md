@@ -17,10 +17,64 @@ I'm open to **freelance work** and like contributing to **open source**.
 
 ## Tools I use
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,pnpm,postgres,php,laravel,python,flask,redis,rust,git&perline=7&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,pnpm,postgres,php,laravel,python,flask,redis,rust,git&perline=7&theme=light" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, pnpm, PostgreSQL, PHP, Laravel, Python, Flask, Redis, Rust, Git">
-</picture>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,php,python,rust,html,css&theme=dark">
+        <img src="https://skillicons.dev/icons?i=ts,js,php,python,rust,html,css&theme=light" alt="TypeScript, JavaScript, PHP, Python, Rust, HTML, CSS" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=light" alt="React, Next.js, Tailwind CSS, Vite" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,laravel,flask&theme=dark">
+        <img src="https://skillicons.dev/icons?i=nodejs,laravel,flask&theme=light" alt="Node.js, Laravel, Flask" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark">
+        <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" alt="PostgreSQL, MySQL, Redis" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tooling</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,pnpm,linux&theme=dark">
+        <img src="https://skillicons.dev/icons?i=git,github,githubactions,pnpm,linux&theme=light" alt="Git, GitHub, GitHub Actions, pnpm, Linux" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Other</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,phpstorm,pycharm&theme=dark">
+        <img src="https://skillicons.dev/icons?i=unity,phpstorm,pycharm&theme=light" alt="Unity, PhpStorm, PyCharm" height="40">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+Plus Drizzle ORM, Turborepo, shadcn/ui, Inertia.js, Better Auth, discord.py, WebGPU, and the OpenAI and Gemini APIs.
 
 ## Right now
 
