@@ -22,8 +22,8 @@ I'm open to **freelance work** and like contributing to **open source**.
     <td><b>Languages</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,php,python,rust,html,css&theme=dark">
-        <img src="https://skillicons.dev/icons?i=ts,js,php,python,rust,html,css&theme=light" alt="TypeScript, JavaScript, PHP, Python, Rust, HTML, CSS" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cphp%2Cpython%2Ccs%2Crust%2Chtml%2Ccss&theme=dark">
+        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cphp%2Cpython%2Ccs%2Crust%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, PHP, Python, C#, Rust, HTML, CSS" height="40">
       </picture>
     </td>
   </tr>
@@ -31,8 +31,8 @@ I'm open to **freelance work** and like contributing to **open source**.
     <td><b>Frontend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark">
-        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=light" alt="React, Next.js, Tailwind CSS, Vite" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite&theme=dark">
+        <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite&theme=light" alt="React, Next.js, Tailwind CSS, Vite" height="40">
       </picture>
     </td>
   </tr>
@@ -40,8 +40,8 @@ I'm open to **freelance work** and like contributing to **open source**.
     <td><b>Backend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,laravel,flask&theme=dark">
-        <img src="https://skillicons.dev/icons?i=nodejs,laravel,flask&theme=light" alt="Node.js, Laravel, Flask" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Claravel%2Cflask&theme=dark">
+        <img src="https://skillicons.dev/icons?i=nodejs%2Claravel%2Cflask&theme=light" alt="Node.js, Laravel, Flask" height="40">
       </picture>
     </td>
   </tr>
@@ -49,8 +49,8 @@ I'm open to **freelance work** and like contributing to **open source**.
     <td><b>Data</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark">
-        <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" alt="PostgreSQL, MySQL, Redis" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Credis&theme=dark">
+        <img src="https://skillicons.dev/icons?i=postgres%2Cmysql%2Credis&theme=light" alt="PostgreSQL, MySQL, Redis" height="40">
       </picture>
     </td>
   </tr>
@@ -58,8 +58,8 @@ I'm open to **freelance work** and like contributing to **open source**.
     <td><b>Tooling</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,pnpm,linux&theme=dark">
-        <img src="https://skillicons.dev/icons?i=git,github,githubactions,pnpm,linux&theme=light" alt="Git, GitHub, GitHub Actions, pnpm, Linux" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cpnpm%2Clinux&theme=dark">
+        <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cpnpm%2Clinux&theme=light" alt="Git, GitHub, GitHub Actions, pnpm, Linux" height="40">
       </picture>
     </td>
   </tr>
@@ -67,8 +67,8 @@ I'm open to **freelance work** and like contributing to **open source**.
     <td><b>Other</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,phpstorm,pycharm&theme=dark">
-        <img src="https://skillicons.dev/icons?i=unity,phpstorm,pycharm&theme=light" alt="Unity, PhpStorm, PyCharm" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity%2Cphpstorm%2Cpycharm&theme=dark">
+        <img src="https://skillicons.dev/icons?i=unity%2Cphpstorm%2Cpycharm&theme=light" alt="Unity, PhpStorm, PyCharm" height="40">
       </picture>
     </td>
   </tr>
