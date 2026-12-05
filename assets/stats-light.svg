@@ -26,7 +26,6 @@
   <text x="46" y="164" class="label">Stars earned</text>
   <text x="248" y="164" class="value" text-anchor="end">1</text>
   <line x1="276" y1="52" x2="276" y2="168" stroke="#d0d7de"/>
-  <text x="338" y="104" class="big" text-anchor="middle">1</text>
-  <text x="338" y="126" class="small" text-anchor="middle">day streak</text>
-  <text x="338" y="152" class="small" text-anchor="middle">best: 2 days</text>
+  <text x="338" y="112" class="big" text-anchor="middle">2</text>
+  <text x="338" y="134" class="small" text-anchor="middle">day longest streak</text>
 </svg>
